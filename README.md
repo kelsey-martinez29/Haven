@@ -19,7 +19,7 @@ These run in the local prototype:
 - **Care circle:** helper invites, trust levels, and availability
 - **Tasks and calendar:** one-time and recurring care tasks, reminders, and scheduling
 - **Helper visits:** PIN check-in, visit checklists, and check-out notes
-- **AI concierge:** plain-language requests, helper suggestions, and draft daily reports that a person approves before anything is shared
+- **AI concierge:** plain-language requests, helper suggestions, and draft daily reports the caregiver can edit, approve, or dismiss before the scheduled nightly send
 - **Care history:** opt-in history with one-click deletion
 
 ## Still to come
