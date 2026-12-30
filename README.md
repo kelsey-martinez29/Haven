@@ -22,6 +22,26 @@ These run in the local prototype:
 - **AI concierge:** plain-language requests, helper suggestions, and draft daily reports the caregiver can edit, approve, or dismiss before the scheduled nightly send
 - **Care history:** opt-in history with one-click deletion
 
+## Screenshots
+
+These are real screens from the local prototype, shown with made-up names and example data.
+
+**Overview.** The AI concierge, items waiting for approval, and today's checklist.
+
+![Haven overview with AI concierge, care inbox, and daily checklist](docs/images/overview.png)
+
+**Care circle.** Helpers grouped by trust level, each with their own permissions.
+
+![Haven care circle with three trust levels](docs/images/care-circle.png)
+
+**Calendar.** The week's care tasks and who is covering each one.
+
+![Haven weekly care calendar](docs/images/calendar.png)
+
+**Helper view.** What a helper sees for today and tomorrow.
+
+![Haven helper dashboard for today and tomorrow](docs/images/helper.png)
+
 ## Still to come
 
 - Secure hosting for families and Ring reviewers
