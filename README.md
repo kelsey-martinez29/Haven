@@ -1,12 +1,36 @@
 # Haven
 
-Haven is an AI-powered care concierge concept that turns compatible Ring cameras and door sensors into a care coordination hub for older adults, families, and caregivers.
+Haven is an AI-powered care concierge that turns compatible Ring cameras and door sensors into a care coordination hub for older adults, families, and caregivers.
 
 Founded by Kelsey Martinez, a Computer Science student at California State University, Sacramento, and a **Ring $500K Appstore Challenge Finalist**.
 
 ## Status
 
-- **Stage:** Informational landing site live; core application currently in initial setup.
+- **Stage:** Working local prototype, in development toward Ring Appstore certification. It is not publicly hosted or Ring-certified yet.
+- **Tests:** Seven automated test suites passing (923 checks, December 30, 2026).
+- **This repository:** Landing page and privacy policy only. The app code is kept private during development.
+
+## What works today
+
+These run in the local prototype:
+
+- **Ring connection:** account linking and signed Ring webhooks, tested with a real Ring Indoor Cam and door sensor
+- **Live view:** watch and listen from a Ring Indoor Cam inside Haven, following the care circle's permissions and rest hours
+- **Care circle:** helper invites, trust levels, and availability
+- **Tasks and calendar:** one-time and recurring care tasks, reminders, and scheduling
+- **Helper visits:** PIN check-in, visit checklists, and check-out notes
+- **AI concierge:** plain-language requests, helper suggestions, and draft daily reports that a person approves before anything is shared
+- **Care history:** opt-in history with one-click deletion
+
+## Still to come
+
+- Secure hosting for families and Ring reviewers
+- Ring Appstore certification and launch
+- Two-way talk (Ring currently limits this for third-party apps on Indoor Cams)
+
+## How it's built
+
+Kelsey leads the product design, scope, and testing, and builds Haven with AI-assisted development using **Grok Build** and **Grok Bot**. The prototype uses Node.js, Express, SQLite, a progressive web app front end, the Ring Appstore APIs, and Cloudflare Workers AI.
 
 ## Website
 
@@ -14,13 +38,6 @@ Founded by Kelsey Martinez, a Computer Science student at California State Unive
 - **Privacy Policy:** https://kelsey-martinez29.github.io/Haven/privacy.html
 
 This repository hosts the static site (`index.html`, `privacy.html`, and `styles.css` at the root) with no build step. A `.nojekyll` file is included so GitHub Pages publishes directly from `main`.
-
-## Planned Capabilities
-
-- Welcomes expected caregivers using consent-based confirmation of Ring camera and door events, then shares visit checklists
-- Proposes care schedules based on helper availability, preferences, and responsibilities
-- Turns visit notes, completed tasks, and check-ins into permission-based daily summaries
-- Tracks essential deliveries using Ring package and door events with authorized updates
 
 ## Important Notice
 
