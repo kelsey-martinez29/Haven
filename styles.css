@@ -144,8 +144,24 @@ a:hover {
   color: var(--teal-deep);
 }
 
+.nav .nav-app,
 .nav .nav-policy {
   margin-left: 0.25rem;
+}
+
+.nav .nav-app {
+  background: var(--teal);
+  border: 1.5px solid var(--teal);
+  color: #fff;
+}
+
+.nav .nav-app:hover {
+  background: var(--teal-deep);
+  border-color: var(--teal-deep);
+  color: #fff;
+}
+
+.nav .nav-policy {
   border: 1.5px solid var(--teal);
   color: var(--teal-deep);
   background: var(--surface);
@@ -666,6 +682,7 @@ h3 {
     width: 100%;
   }
 
+  .nav .nav-app,
   .nav .nav-policy {
     margin-left: 0;
   }
